@@ -5,7 +5,7 @@
 #include<TlHelp32.h>
 #include<vector> 
 
-
+//Ëæ±ãÐÞ¸ÄµÄ²âÊÔ
 
 typedef LONG KPRIORITY;
 typedef struct _UNICODE_STRING {
